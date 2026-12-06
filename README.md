@@ -21,6 +21,7 @@ Copy `.github/skills/design-research-intelligence/` into a compatible repository
 - `templates/`: reusable research deliverables
 - `workflows/`: repeatable operating procedures
 - `examples/`: sample reports demonstrating evidence-based analysis
+- `tests/`: eight domain tests, cross-domain adversarial tests, scorecard, and run log template
 
 ## Usage
 Ask a specific question, for example:
