@@ -43,4 +43,4 @@ DRI should clarify the decision, research the relevant sources, separate evidenc
 Current release: **1.0.0**. See [CHANGELOG](CHANGELOG.md).
 
 ## License
-MIT. See [LICENSE](LICENSE).
+CC0 1.0 Universal. See [LICENSE](LICENSE).
