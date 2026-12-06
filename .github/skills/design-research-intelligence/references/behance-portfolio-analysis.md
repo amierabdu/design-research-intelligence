@@ -35,3 +35,11 @@ Understand why selected portfolio projects communicate quality, earn attention, 
 
 ## Portfolio improvement
 Recommend changes to cover, project order, storytelling, visual hierarchy, image sequence, captions, and proof. Prioritize the first screen and first 3-5 scrolls because they shape the initial reading experience, but do not invent platform ranking mechanics.
+
+## Visual access fallback
+If the project page loads but gallery images cannot be inspected at useful resolution:
+- Do not score or describe visual craft.
+- Mark cover, art direction, typography, mockups, composition, and pacing as **Not Verified** where evidence is insufficient.
+- Request screenshots or exported project images for a complete visual audit.
+- A textual project description may support analysis of positioning, scope, credits, and narrative only.
+- Do not substitute thumbnail metadata, tags, appreciation counts, or view counts for visual inspection.
