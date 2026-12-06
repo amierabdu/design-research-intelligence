@@ -49,3 +49,15 @@ Never invent current prices or platform fees. Verify them at source and state da
 - Clear naming and folder structure
 - No accidental duplicates or trademark misuse
 - Preview accurately represents included files
+
+## Contributor-access verification
+Before recommending a marketplace, verify that a new contributor can actually join on the date of research. Distinguish:
+- Marketplace brand from the operating contributor portal or acquired sister platform.
+- Native icon-pack submissions from general vector/illustration submissions.
+- Open registration, invitation-only intake, paused applications, and closed contributor registration.
+- Advertised maximum royalty rates from guaranteed per-download earnings.
+- Platform search-result counts from unique active products, buyer demand, downloads, sales, or revenue.
+
+For platform families (for example, a marketplace plus a separate icon library and a general stock-vector contributor portal), trace the official contributor documentation to the exact upload destination for the asset type being researched. If the icon submission route is closed but general vector uploads remain open, report those as separate channels rather than treating them as interchangeable.
+
+Record the date checked and re-check eligibility, technical requirements, payout thresholds, and license terms before launch.
